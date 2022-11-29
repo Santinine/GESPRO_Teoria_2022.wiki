@@ -1,4 +1,5 @@
-# **Página de inicio de CodeShare**
+# Introducción
+Apartado Wiki de la aplicación CodeShare
 
 # Miembros
 
