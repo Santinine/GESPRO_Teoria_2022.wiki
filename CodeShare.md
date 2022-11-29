@@ -8,9 +8,9 @@
 |Óscar Merino Martínez   | omm1002@alu.ubu.es|
 
 # Fases
-+ Usuarios
-+ Interacción con otros usuarios
-+ Ayuda
-+ Edición de código
-+ Administración
-+ Otros
++ [Usuarios](#usuarios)
++ [Interacción con otros usuarios](#interaccion-con-otros-usuarios)
++ [Ayuda](#ayuda)
++ [Edición de código](#edicion-de-codigo)
++ [Administración](#administracion)
++ [Otros](#otros)
