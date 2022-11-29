@@ -8,3 +8,9 @@
 |Óscar Merino Martínez   | omm1002@alu.ubu.es|
 
 # Fases
++ Usuarios
++ Interacción con otros usuarios
++ Ayuda
++ Edición de código
++ Administración
++ Otros
