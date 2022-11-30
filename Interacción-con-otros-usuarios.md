@@ -22,7 +22,7 @@
 
 # Visualización de publicaciones
 
-| Identificador              |               X                |
+| Identificador              |               9                |
 |----------------------------|--------------------------------|
 | Nombre                     | Ver publicaciones de otros usuarios |
 | Descripción                | Como usuario poder visualizar correctamente las publicaciones de otros usuarios y así buscar lo que necesito|
@@ -33,7 +33,7 @@
 
 # Aprendizaje con tutoriales
 
-| Identificador              |               X                |
+| Identificador              |               10                |
 |----------------------------|--------------------------------|
 | Nombre                     | Aprendizaje mediante tutoriales de otros usuarios |
 | Descripción                | Como cliente quiero dar la oportunidad a los usuarios de compartir tutoriales y poder ayudar a la comunidad|
