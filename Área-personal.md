@@ -3,6 +3,6 @@
 | Identificador              |               2                |
 |----------------------------|--------------------------------|
 | Nombre                     | Área personal                  |
-| Descripción                | Como cliente quiero que los usuarios puedan registrarse en la pagina web, con el usuario y contraseña que deseen|
-| Condiciones de satisfacción| - Correcta creación de usuario <br> - Contraseña con mayúscula y 8 caracteres|
-| Estimación                 | 2 días                         | 
+| Descripción                | Como usuario de la página web necesito una ventana para modificar los datos personales|
+| Condiciones de satisfacción| - Correcta modificación de los datos|
+| Estimación                 | 5 días                         | 
