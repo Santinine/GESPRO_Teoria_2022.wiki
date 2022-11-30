@@ -26,5 +26,5 @@
 |----------------------------|--------------------------------|
 | Nombre                     | Ver publicaciones de otros usuarios |
 | Descripción                | Como usuario poder visualizar correctamente las publicaciones de otros usuarios y así buscar lo que necesito|
-| Condiciones de satisfacción| - Búsqueda de usuarios por nombre de user <br> - Correcta visualización del perfil (con las publicaciones) <br> - Búsqueda por título de publicación|
-| Estimación                 | 1 día                         | 
+| Condiciones de satisfacción| - Búsqueda de publicaciones por filtros <br> - Listado de la búsqueda <br> - Correcta visualización de la publicación|
+| Estimación                 | 4 día                         | 
