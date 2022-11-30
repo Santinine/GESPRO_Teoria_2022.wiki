@@ -6,3 +6,12 @@
 | Descripción                | Como cliente quiero dar la posibilidad al resto de usuarios que utilicen la web de trabajar conjuntamente sobre un código que después será compilable y ejecutable  |
 | Condiciones de satisfacción| - Que los cambios en el código sean vistos por elresto de usuarios. <br> - Alta frecuencia de actualización <br> - Que la línea de código que esté siendo modificada por una persona no pueda ser alterada por otro usuario en el mismo tiempo. |
 | Estimación                 | 4 días                         | 
+
+
+
+| Identificador              |               8                |
+|----------------------------|--------------------------------|
+| Nombre                     |   Visualizar documentación de lenguajes de programación                  |
+| Descripción                | Como usuario necesito poder acceder a la documentación de los códigos publicados y de los lenguajes de programación |
+| Condiciones de satisfacción| - Poder ver la documentación de los códigos correctamente. <br> - Permitir la edición de la documentación de los códigos propios del usuario. |
+| Estimación                 | 2 días                         | 
