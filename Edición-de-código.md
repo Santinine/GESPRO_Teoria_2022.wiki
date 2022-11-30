@@ -7,7 +7,7 @@
 | Condiciones de satisfacción| - Que los cambios en el código sean vistos por elresto de usuarios. <br> - Alta frecuencia de actualización <br> - Que la línea de código que esté siendo modificada por una persona no pueda ser alterada por otro usuario en el mismo tiempo. |
 | Estimación                 | 4 días                         | 
 
-#Visualizar Documentación de Lenguajes de Programación
+# Visualizar Documentación de Lenguajes de Programación
 
 | Identificador              |               8                |
 |----------------------------|--------------------------------|
