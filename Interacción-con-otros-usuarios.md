@@ -14,7 +14,7 @@
 | Identificador              |               3                |
 |----------------------------|--------------------------------|
 | Nombre                     | Puntuar valor de la respuesta de otros usuarios |
-| Descripción                | Como usuario debe de ser capaz de puntuar las respuestas que dan otros usuarios a determinados problemas en función de la eficacia de las soluciones propuestas|
+| Descripción                | Como usuario debo de ser capaz de puntuar las respuestas que dan otros usuarios a determinados problemas en función de la eficacia de las soluciones propuestas|
 | Condiciones de satisfacción| - Puntuación de la publicación visible para el resto de usuarios|
 | Estimación                 | 1 día                         | 
 
@@ -22,9 +22,9 @@
 
 # Visualización de publicaciones
 
-| Identificador              |               3                |
+| Identificador              |               X                |
 |----------------------------|--------------------------------|
-| Nombre                     | Puntuar valor de la respuesta de otros usuarios |
-| Descripción                | Como usuario debe de ser capaz de puntuar las respuestas que dan otros usuarios a determinados problemas en función de la eficacia de las soluciones propuestas|
-| Condiciones de satisfacción| - Puntuación de la publicación visible para el resto de usuarios|
+| Nombre                     | Ver publicaciones de otros usuarios |
+| Descripción                | Como usuario poder visualizar correctamente las publicaciones de otros usuarios y así buscar lo que necesito|
+| Condiciones de satisfacción| - Búsqueda de usuarios por nombre de user <br> - Correcta visualización del perfil (con las publicaciones) <br> - Búsqueda por título de publicación|
 | Estimación                 | 1 día                         | 
