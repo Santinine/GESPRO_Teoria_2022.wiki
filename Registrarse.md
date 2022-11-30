@@ -4,6 +4,6 @@
 |----------------------------|--------------------------------|
 | Nombre                     | Registrarse                    |
 | Descripción                | Como cliente quiero que los usuarios puedan registrarse en la pagina web, con el usuario y contraseña que deseen|
-| Condiciones de satisfacción| 1.Correcta creación de usuario <br> 2.Contraseña con mayúscula y 8 caracteres|
+| Condiciones de satisfacción| * Correcta creación de usuario <br> * Contraseña con mayúscula y 8 caracteres|
 | Estimación                 | 2 días                         | 
  
