@@ -1,6 +1,7 @@
 # Historia de Usuario
+
+| Identificador              |               1                |
 |----------------------------|--------------------------------|
-| Identificador              |               1                | 
 | Nombre                     | Registrarse                    |
 |                            | Como cliente quiero que los    |
 | Descripción                | usuarios puedan registrarse en | 
