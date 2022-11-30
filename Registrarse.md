@@ -1,5 +1,5 @@
 # Historia de Usuario
-
+|----------------------------|--------------------------------|
 | Identificador              |               1                | 
 | Nombre                     | Registrarse                    |
 |                            | Como cliente quiero que los    |
