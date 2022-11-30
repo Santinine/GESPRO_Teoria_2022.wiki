@@ -9,12 +9,18 @@
 
 
 
+
+
+
 | Identificador              |               8                |
 |----------------------------|--------------------------------|
 | Nombre                     |   Visualizar documentación de lenguajes de programación                  |
 | Descripción                | Como usuario necesito poder acceder a la documentación de los códigos publicados y de los lenguajes de programación |
 | Condiciones de satisfacción| - Poder ver la documentación de los códigos correctamente. <br> - Permitir la edición de la documentación de los códigos propios del usuario. |
 | Estimación                 | 2 días                         | 
+
+
+
 
 
 
