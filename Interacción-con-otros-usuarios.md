@@ -6,3 +6,15 @@
 | Descripción                | Como usuario debo de ser capaz de interactuar a través de un chat en línea con profesionales que sean capaces de resolver mi problema en ese instante de tiempo.|
 | Condiciones de satisfacción| - Que encuentre usuarios en línea que satisfagan el problema que resolver <br> - Que no se pierda la comunicación entre las dos personas|
 | Estimación                 | 3 días                         |
+
+
+
+# Valoración de respuestas
+
+| Identificador              |               3                |
+|----------------------------|--------------------------------|
+| Nombre                     | Puntuar valor de la respuesta de otros usuarios |
+| Descripción                | Como usuario debe de ser capaz de puntuar las respuestas que dan otros usuarios a determinados problemas en función de la eficacia de las soluciones propuestas|
+| Condiciones de satisfacción| - Puntuación de la publicación visible para el resto de usuarios|
+| Estimación                 | 1 día                         | 
+ 
