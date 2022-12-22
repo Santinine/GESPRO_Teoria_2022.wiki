@@ -15,4 +15,4 @@
 | Nombre                     | Foro de dudas |
 | Descripción                | Como cliente quiero que los usuarios puedan acceder a un foro para poder interactuar con el resto de la comunidad, resolviendo dudas o compartiendo conocimiento|
 | Condiciones de satisfacción| - Creación de hilos para conversar <br> - Permitir interactuar a los usuarios|
-| Estimación                 | 2 días                         |
+| Estimación                 | 1 días                         |
