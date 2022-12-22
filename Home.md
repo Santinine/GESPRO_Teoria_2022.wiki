@@ -16,4 +16,3 @@ Apartado Wiki de la aplicación CodeShare
 + [Ayuda](Ayuda)
 + [Edición de código](Edición-de-código)
 + [Administración](Administración)
-+ [Otros](Otros)
