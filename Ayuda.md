@@ -6,7 +6,7 @@
 | Nombre                     | Atención al cliente |
 | Descripción                | Como cliente quiero que el usuario tenga acceso a atención personalizada, para poder resolver todos sus problemas técnicos|
 | Condiciones de satisfacción| - Rápida atención al cliente <br> - Uso de un servicio de mensajería rápido y seguro|
-| Estimación                 | 5 días                         |
+| Estimación                 | 3 días                         |
 
 ## Historia de Usuario-Foro de dudas
 
