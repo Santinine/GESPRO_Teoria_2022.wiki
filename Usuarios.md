@@ -16,7 +16,7 @@
 | Nombre                     | Área personal                  |
 | Descripción                | Como usuario de la página web necesito una ventana para modificar los datos personales|
 | Condiciones de satisfacción| - Correcta modificación de los datos|
-| Estimación                 | 3 días                         |
+| Estimación                 | 2 días                         |
  
 ## Historia de Usuario-Enlace de redes sociales
 
