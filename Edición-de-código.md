@@ -5,7 +5,7 @@
 | Nombre                     | Editor de código cooperativo                    |
 | Descripción                | Como cliente quiero dar la posibilidad al resto de usuarios que utilicen la web de trabajar conjuntamente sobre un código que después será compilable y ejecutable  |
 | Condiciones de satisfacción| - Que los cambios en el código sean vistos por elresto de usuarios. <br> - Alta frecuencia de actualización <br> - Que la línea de código que esté siendo modificada por una persona no pueda ser alterada por otro usuario en el mismo tiempo. |
-| Estimación                 | 2 días                         | 
+| Estimación                 | 1 días                         | 
 
 # Visualizar Documentación de Lenguajes de Programación
 
